@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 940" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <!-- Luminous near-white base canvas with bright uncluttered center -->
+    <radialGradient id="baseGlow" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#F7FAFF"/>
+      <stop offset="100%" stop-color="#E7F0FE"/>
+    </radialGradient>
+
+    <!-- Upper-left layered washes -->
+    <linearGradient id="tlOuter" x1="0" y1="0" x2="520" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8DCFA"/>
+      <stop offset="55%" stop-color="#E5EFFD"/>
+      <stop offset="100%" stop-color="#F6FAFF" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="tlMidBlue" x1="0" y1="0" x2="260" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3C7B"/>
+      <stop offset="100%" stop-color="#2D56A3"/>
+    </linearGradient>
+
+    <linearGradient id="tlDeepNavy" x1="0" y1="0" x2="170" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1E49"/>
+      <stop offset="100%" stop-color="#18326E"/>
+    </linearGradient>
+
+    <!-- Left-to-bottom pale sweeping wash -->
+    <linearGradient id="blWash" x1="0" y1="940" x2="760" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BCD4FA" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#DCE9FD" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#F5F9FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="blSecondary" x1="0" y1="940" x2="620" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE9FE" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#F4F8FF" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <!-- Right soft sweeping waves -->
+    <linearGradient id="rightRibbon" x1="1672" y1="120" x2="1080" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4E4FC" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#E8F1FE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Bottom-right layered corporate arcs -->
+    <linearGradient id="brSoftOuter" x1="1672" y1="540" x2="1120" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8DDFB" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E4EFFD" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="brBand" x1="1672" y1="610" x2="1200" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9EBDF0" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#C3D8FA" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="brMidBlue" x1="1320" y1="940" x2="1672" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#274D99"/>
+      <stop offset="100%" stop-color="#193472"/>
+    </linearGradient>
+
+    <linearGradient id="brDeepNavy" x1="1450" y1="940" x2="1672" y2="795" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142A60"/>
+      <stop offset="100%" stop-color="#0D1C44"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base bright background -->
+  <rect width="1672" height="940" fill="url(#baseGlow)"/>
+
+  <!-- Upper-left pale sweeping wash -->
+  <path d="M0 0 H455 C340 165 185 335 0 485 Z" fill="url(#tlOuter)"/>
+
+  <!-- Left side sweeping pale-blue arc toward bottom-left -->
+  <path d="M0 320 C145 215 305 100 415 0 H0 Z" fill="#E6F0FE" opacity="0.45"/>
+  <path d="M0 440 C190 520 430 675 680 940 H0 Z" fill="url(#blWash)"/>
+  <path d="M0 895 C195 755 430 660 660 665 C515 765 375 860 270 940 H0 Z" fill="url(#blSecondary)"/>
+
+  <!-- Right side soft curved wash -->
+  <path d="M1618 0 C1540 275 1370 615 995 940 H1672 V0 Z" fill="url(#rightRibbon)"/>
+  <path d="M1672 510 C1485 575 1300 725 1135 940 H1672 Z" fill="url(#brSoftOuter)"/>
+
+  <!-- Delicate sweeping diagonal lines (upper-left and lower-right) -->
+  <path d="M0 475 C135 280 320 115 575 0" stroke="#B6CEF5" stroke-width="2" opacity="0.8"/>
+  <path d="M885 940 C1155 835 1425 715 1672 560" stroke="#9DBDF0" stroke-width="1.8" opacity="0.78"/>
+
+  <!-- Upper-left mid blue and deep navy corner arcs -->
+  <path d="M0 0 H238 C175 105 95 190 0 250 Z" fill="url(#tlMidBlue)"/>
+  <path d="M0 0 H148 C100 48 52 86 0 114 Z" fill="url(#tlDeepNavy)"/>
+
+  <!-- Bottom-right layered blue and deep navy corner arcs -->
+  <path d="M1185 940 C1275 765 1455 645 1672 605 V940 Z" fill="url(#brBand)"/>
+  <path d="M1315 940 C1385 805 1515 715 1672 692 V940 Z" fill="url(#brMidBlue)"/>
+  <path d="M1445 940 C1500 855 1580 808 1672 794 V940 Z" fill="url(#brDeepNavy)"/>
+</svg>
